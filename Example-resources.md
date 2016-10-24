@@ -10,3 +10,8 @@ MARC-XML via OAI-PMH: https://gist.github.com/acka47/c213e13f08d2991259389125679
 
 # Individual resources
 
+## De vita...
+
+Archived version: http://web.archive.org/web/20100213061127/http://www.digitalisiertedrucke.de/record/490805?ln=de
+
+MARC-XML: https://gist.github.com/acka47/c041345189e225b5390dfe3d3f3090cb
